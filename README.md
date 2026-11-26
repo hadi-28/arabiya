@@ -1,48 +1,42 @@
-# ARABIYA — Arabic Learning Space
+# ARABIYA 2.0 — Arabic Learning Space
 
-Website pembelajaran Bahasa Arab interaktif untuk jenjang Madrasah Aliyah (kelas X, XI, dan XII).
+Website pembelajaran Bahasa Arab interaktif untuk Madrasah Aliyah kelas X, XI, dan XII.
 
-## Fitur
-- Landing page responsif.
-- Pilihan materi berdasarkan kelas X, XI, dan XII.
-- Flashcard kosakata dengan pencarian.
-- Tombol pelafalan menggunakan fitur Speech Synthesis pada browser/perangkat yang mendukung.
-- Pengenalan dasar Qawaid: isim, fi'il, dan huruf.
-- Kuis interaktif dengan skor tersimpan di browser (`localStorage`).
-- Teks qira'ah dengan tombol tampil/sembunyikan terjemahan.
-- Navigasi responsif untuk perangkat seluler.
+## Fitur versi 2.0
+- Peta materi untuk kelas X, XI, dan XII.
+- 12 topik belajar dengan tujuan, konsep, contoh, aktivitas, dan refleksi.
+- Penanda materi selesai dan dashboard progres belajar.
+- Flashcard kosakata dengan pencarian, filter tema, dan audio browser.
+- Ringkasan qawaid per jenjang.
+- Bacaan Arab per jenjang dengan terjemahan dan audio.
+- Kuis 5 soal per jenjang dengan umpan balik dan poin.
+- Penyimpanan progres menggunakan `localStorage` pada browser/perangkat.
 
 ## Cara menjalankan
-1. Ekstrak file ZIP.
-2. Buka folder `ARABIYA-Website`.
-3. Buka `index.html` di browser untuk melihat website.
-4. Untuk pengembangan, edit file HTML, CSS, dan JavaScript sesuai kebutuhan.
+1. Ekstrak ZIP.
+2. Buka `index.html` di browser untuk melihat website.
+3. Untuk publikasi GitHub Pages, unggah seluruh file ke root repository.
 
-## Cara memasukkan ke GitHub Pages
-1. Buat repository baru di GitHub, misalnya `arabiya-learning`.
-2. Ekstrak ZIP ini di komputer.
-3. Unggah **isi folder `ARABIYA-Website`** ke repository (pastikan `index.html` berada di root repository, bukan di dalam folder tambahan).
-4. Buka **Settings → Pages**.
-5. Pada bagian **Build and deployment**, pilih **Deploy from a branch**.
-6. Pilih branch `main` dan folder `/ (root)`, lalu klik **Save**.
-7. Tunggu proses publikasi selesai. GitHub akan menampilkan alamat website di halaman Pages.
+## Struktur file
+- `index.html`
+- `style.css`
+- `data.js`
+- `app.js`
+- `favicon.svg`
+- `README.md`
 
-## Struktur folder
-```text
-ARABIYA-Website/
-├── index.html
-├── README.md
-├── assets/
-│   └── favicon.svg
-├── css/
-│   └── style.css
-└── js/
-    ├── app.js
-    └── data.js
-```
+## Memperbarui repository GitHub
+1. Buka repository `hadi-28/arabiya`.
+2. Pilih **Add file → Upload files**.
+3. Ekstrak ZIP ini di komputer.
+4. Buka folder hasil ekstrak, lalu pilih keenam file di dalamnya (bukan ZIP dan bukan folder luarnya).
+5. Seret file ke halaman Upload files GitHub.
+6. Pastikan file diarahkan ke root repository, bukan ke folder baru.
+7. Commit changes ke branch `main`.
+8. Tunggu GitHub Pages selesai membangun ulang website.
 
-## Catatan pengembangan
-- Materi di dalam website merupakan konten contoh awal dan perlu disesuaikan dengan ATP, buku ajar, serta kurikulum yang digunakan madrasah.
-- Skor kuis dan progres sederhana disimpan di browser masing-masing perangkat. Data belum tersinkron antarperangkat dan belum tersedia dashboard guru.
-- Audio pelafalan menggunakan suara Arab yang tersedia di sistem/browser. Kualitas dan ketersediaannya dapat berbeda pada tiap perangkat.
-- Website ini tidak memerlukan proses build atau instalasi package. GitHub Pages dapat menyajikan file statis secara langsung.
+## Catatan kurikulum
+Topik dan contoh pada versi ini merupakan rancangan bahan belajar awal untuk MA. Konten belum dimaksudkan sebagai salinan daftar bab resmi. Guru/pengelola perlu menyesuaikan urutan, kedalaman, istilah, tujuan, dan asesmen dengan CP, ATP, buku ajar yang digunakan, serta kebijakan madrasah.
+
+## Catatan penyimpanan
+Progres dan poin tersimpan di browser/perangkat yang digunakan. Data tidak tersinkron otomatis antarperangkat dan dapat hilang jika data situs/browser dihapus.

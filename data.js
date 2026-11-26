@@ -1,36 +1,104 @@
 window.ARABIYA_DATA = {
+  classInfo: {
+    X: {title:"Kelas X", subtitle:"Fondasi kosakata dan struktur sederhana", level:"Fase E"},
+    XI: {title:"Kelas XI", subtitle:"Pengembangan pemahaman teks dan pola kalimat", level:"Fase F"},
+    XII: {title:"Kelas XII", subtitle:"Penguatan komunikasi dan analisis bahasa", level:"Fase F"}
+  },
   classes: {
     X: [
-      {icon:"أ", tone:"green", tag:"MUFRODAT", title:"Kosakata di Sekolah", desc:"Mengenal nama benda, tempat, dan aktivitas yang ada di lingkungan sekolah.", meta:"8 kosakata inti", target:"kosakata"},
-      {icon:"ن", tone:"gold", tag:"QAWAID", title:"Isim, Fi'il, dan Huruf", desc:"Memahami tiga kelompok kata sebagai dasar membaca kalimat Arab.", meta:"Konsep dasar", target:"qawaid"},
-      {icon:"ق", tone:"lilac", tag:"QIRA'AH", title:"Hobi dan Kegiatan", desc:"Membaca teks pendek dan menemukan informasi penting di dalamnya.", meta:"1 teks bacaan", target:"bacaan"}
+      {id:"x-01",icon:"أ",tone:"green",tag:"مُفْرَدَات",title:"Di Madrasah",desc:"Mengenal benda, tempat, dan orang di lingkungan madrasah.",duration:"15 menit",objectives:["Mengidentifikasi kosakata benda dan tempat di madrasah.","Mengucapkan kosakata dengan pelafalan yang dapat dipahami.","Menggunakan kosakata dalam frasa sederhana."],concept:"Kosakata menjadi bekal awal untuk memahami instruksi, menyebut benda, dan menceritakan lingkungan belajar. Perhatikan bentuk kata dan penggunaannya dalam konteks.",examples:[{ar:"هٰذَا كِتَابٌ",latin:"hādzā kitābun",meaning:"Ini sebuah buku."},{ar:"هٰذِهِ مَدْرَسَةٌ",latin:"hādzihi madrasatun",meaning:"Ini sebuah madrasah."},{ar:"الطَّالِبُ فِي الْفَصْلِ",latin:"aṭ-ṭālibu fil-faṣli",meaning:"Siswa itu berada di kelas."}],activity:["Baca setiap contoh dengan suara jelas.","Tandai kata benda yang kamu kenali.","Buat dua kalimat tentang benda di kelasmu."],reflection:"Dapatkah kamu menyebutkan lima benda di kelas menggunakan Bahasa Arab?"},
+      {id:"x-02",icon:"ن",tone:"gold",tag:"قَوَاعِد",title:"Isim, Fi'il, dan Huruf",desc:"Membedakan tiga jenis kalimah sebagai dasar memahami kalimat Arab.",duration:"20 menit",objectives:["Menjelaskan pengertian isim, fi'il, dan huruf secara sederhana.","Mengelompokkan contoh kata berdasarkan jenisnya.","Menemukan jenis kalimah dalam kalimat pendek."],concept:"Kalimah dalam Bahasa Arab secara umum dikelompokkan menjadi isim (kata benda atau nama), fi'il (kata kerja), dan huruf (kata tugas yang menghubungkan atau memberi fungsi makna pada kata lain).",examples:[{ar:"مَدْرَسَةٌ — كِتَابٌ",latin:"madrasatun — kitābun",meaning:"Isim: madrasah — buku."},{ar:"كَتَبَ — يَكْتُبُ",latin:"kataba — yaktubu",meaning:"Fi'il: telah menulis — sedang/akan menulis."},{ar:"فِي — مِنْ — إِلَى",latin:"fī — min — ilā",meaning:"Huruf: di/dalam — dari — ke."}],activity:["Kelompokkan kata مَسْجِدٌ, يَذْهَبُ, dan فِي.","Cari satu contoh isim dan fi'il dari bacaan.","Jelaskan alasan pengelompokanmu."],reflection:"Apa perbedaan paling mudah untuk mengenali isim dan fi'il?"},
+      {id:"x-03",icon:"ح",tone:"lilac",tag:"حِوَار",title:"Perkenalan Diri",desc:"Menyampaikan nama, asal, dan status sebagai pelajar melalui dialog sederhana.",duration:"15 menit",objectives:["Memahami ungkapan salam dan perkenalan.","Menjawab pertanyaan sederhana tentang identitas.","Mempraktikkan dialog singkat secara berpasangan."],concept:"Ungkapan perkenalan membantu membangun komunikasi. Perhatikan penggunaan أَنَا (saya), اِسْمِي (nama saya), dan مِنْ (dari).",examples:[{ar:"السَّلَامُ عَلَيْكُمْ",latin:"as-salāmu 'alaikum",meaning:"Semoga keselamatan tercurah kepadamu."},{ar:"اِسْمِي أَحْمَدُ",latin:"ismī Aḥmadu",meaning:"Nama saya Ahmad."},{ar:"أَنَا مِنْ إِنْدُونِيسِيَا",latin:"anā min Indūnīsiyā",meaning:"Saya berasal dari Indonesia."}],activity:["Baca dialog salam dan perkenalan.","Ganti nama dan asal dengan identitas tokoh rekaan.","Praktikkan dialog bersama teman."],reflection:"Dapatkah kamu memperkenalkan diri dalam tiga kalimat Bahasa Arab?"},
+      {id:"x-04",icon:"ق",tone:"green",tag:"قِرَاءَة",title:"Kegiatan Sehari-hari",desc:"Membaca teks pendek dan menemukan informasi tentang rutinitas.",duration:"20 menit",objectives:["Menemukan informasi tersurat dalam teks pendek.","Mengidentifikasi kata kerja yang menunjukkan kegiatan.","Menyampaikan kembali isi teks dengan kalimat sederhana."],concept:"Teks kegiatan sehari-hari sering menggunakan fi'il mudhari' untuk menggambarkan aktivitas yang dilakukan secara rutin.",examples:[{ar:"أَسْتَيْقِظُ فِي الصَّبَاحِ",latin:"astayqiẓu fiṣ-ṣabāḥi",meaning:"Saya bangun pada pagi hari."},{ar:"أَذْهَبُ إِلَى الْمَدْرَسَةِ",latin:"adzhabu ilal-madrasati",meaning:"Saya pergi ke madrasah."},{ar:"أَقْرَأُ الْكِتَابَ",latin:"aqra'ul-kitāba",meaning:"Saya membaca buku."}],activity:["Baca teks secara mandiri.","Garisbawahi kata kerja.","Susun tiga kegiatan harianmu dalam Bahasa Arab."],reflection:"Kata kerja apa saja yang kamu temukan dalam bacaan?"}
     ],
     XI: [
-      {icon:"ض", tone:"green", tag:"MUFRADAT", title:"Kehidupan Sehari-hari", desc:"Mengembangkan kosakata tentang rutinitas, lingkungan, dan aktivitas.", meta:"Kosakata tematik", target:"kosakata"},
-      {icon:"ج", tone:"gold", tag:"QAWAID", title:"Jumlah Ismiyah", desc:"Mengenali mubtada dan khabar serta pola kalimat nominal.", meta:"Pola kalimat", target:"qawaid"},
-      {icon:"ح", tone:"lilac", tag:"QIRA'AH", title:"Perjalanan dan Pengalaman", desc:"Membaca teks tematik dan memahami informasi tersurat.", meta:"Pemahaman bacaan", target:"bacaan"}
+      {id:"xi-01",icon:"م",tone:"green",tag:"مُفْرَدَات",title:"Kehidupan Sehari-hari",desc:"Mengembangkan kosakata rutinitas, keluarga, dan lingkungan sosial.",duration:"20 menit",objectives:["Memahami kosakata tentang rutinitas dan keluarga.","Menggunakan kosakata dalam kalimat kontekstual.","Menyampaikan informasi sederhana tentang kegiatan."],concept:"Kosakata tematik akan lebih mudah diingat jika dipelajari dalam kelompok makna dan digunakan dalam kalimat, bukan dihafalkan secara terpisah.",examples:[{ar:"أُسْرَةٌ",latin:"usratun",meaning:"Keluarga."},{ar:"وَاجِبٌ مَنْزِلِيٌّ",latin:"wājibun manziliyyun",meaning:"Pekerjaan rumah."},{ar:"أُسَاعِدُ أُمِّي",latin:"usā'idu ummī",meaning:"Saya membantu ibu."}],activity:["Kelompokkan kosakata berdasarkan tema.","Buat lima kalimat tentang kegiatan di rumah.","Ceritakan satu kegiatan yang kamu sukai."],reflection:"Bagaimana cara menggunakan kosakata baru dalam percakapan?"},
+      {id:"xi-02",icon:"ج",tone:"gold",tag:"نَحْو",title:"Jumlah Ismiyah",desc:"Memahami susunan mubtada dan khabar dalam kalimat nominal.",duration:"20 menit",objectives:["Menjelaskan fungsi mubtada dan khabar.","Mengidentifikasi unsur jumlah ismiyah.","Menyusun kalimat nominal sederhana."],concept:"Jumlah ismiyah adalah kalimat yang diawali isim. Dalam pola dasar, mubtada menjadi pokok pembicaraan dan khabar memberikan informasi tentang mubtada.",examples:[{ar:"الطَّالِبُ مُجْتَهِدٌ",latin:"aṭ-ṭālibu mujtahidun",meaning:"Siswa itu rajin."},{ar:"الْمَدْرَسَةُ كَبِيرَةٌ",latin:"al-madrasatu kabīratun",meaning:"Madrasah itu besar."},{ar:"الْكِتَابُ جَدِيدٌ",latin:"al-kitābu jadīdun",meaning:"Buku itu baru."}],activity:["Tentukan mubtada dan khabar pada contoh.","Ganti mubtada dengan kata lain yang sesuai.","Buat tiga jumlah ismiyah."],reflection:"Apa informasi yang diberikan khabar tentang mubtada?"},
+      {id:"xi-03",icon:"إ",tone:"lilac",tag:"نَحْو",title:"Na'at dan Man'ut",desc:"Mengenali kata sifat dan kata yang diterangkannya.",duration:"20 menit",objectives:["Menjelaskan pengertian na'at dan man'ut.","Menemukan pasangan kata sifat dan kata yang disifati.","Membuat frasa sederhana dengan pola na'at-man'ut."],concept:"Na'at adalah kata yang menerangkan sifat man'ut. Dalam contoh dasar, na'at mengikuti man'ut pada beberapa aspek kesesuaian, seperti jenis dan ma'rifah-nakirah.",examples:[{ar:"كِتَابٌ جَدِيدٌ",latin:"kitābun jadīdun",meaning:"Sebuah buku baru."},{ar:"الطَّالِبَةُ الْمُجْتَهِدَةُ",latin:"aṭ-ṭālibatul-mujtahidatu",meaning:"Siswi yang rajin."},{ar:"مَدْرَسَةٌ كَبِيرَةٌ",latin:"madrasatun kabīratun",meaning:"Sebuah madrasah besar."}],activity:["Tandai man'ut dan na'at dalam contoh.","Cocokkan kata benda dengan sifat yang sesuai.","Susun tiga frasa sifat."],reflection:"Mengapa bentuk na'at perlu memperhatikan man'ut?"},
+      {id:"xi-04",icon:"ق",tone:"green",tag:"قِرَاءَة",title:"Perjalanan dan Pengalaman",desc:"Memahami teks pengalaman dan mengurutkan informasi di dalamnya.",duration:"25 menit",objectives:["Menentukan gagasan utama teks.","Mengidentifikasi informasi waktu dan tempat.","Menceritakan kembali pengalaman secara runtut."],concept:"Saat membaca teks pengalaman, perhatikan kata penanda waktu, tempat, dan urutan kejadian. Hubungan antar kalimat membantu pembaca memahami alur cerita.",examples:[{ar:"فِي الْعُطْلَةِ الْمَاضِيَةِ",latin:"fil-'uṭlati al-māḍiyati",meaning:"Pada liburan yang lalu."},{ar:"زُرْتُ جَدِّي",latin:"zurtu jaddī",meaning:"Saya mengunjungi kakek saya."},{ar:"ثُمَّ عُدْتُ إِلَى الْبَيْتِ",latin:"tsumma 'udtu ilal-baiti",meaning:"Kemudian saya kembali ke rumah."}],activity:["Baca teks dan tandai penanda waktu.","Susun peristiwa sesuai urutan.","Tuliskan ringkasan tiga kalimat."],reflection:"Apa yang membantumu memahami urutan peristiwa dalam teks?"}
     ],
     XII: [
-      {icon:"ث", tone:"green", tag:"MUFRADAT", title:"Isu dan Kehidupan Modern", desc:"Memahami kosakata untuk tema sosial, pendidikan, dan teknologi.", meta:"Kosakata lanjutan", target:"kosakata"},
-      {icon:"ص", tone:"gold", tag:"QAWAID", title:"Fi'il dan Perubahannya", desc:"Mengenali bentuk fi'il dan penggunaannya dalam konteks kalimat.", meta:"Penguatan sharaf", target:"qawaid"},
-      {icon:"ب", tone:"lilac", tag:"QIRA'AH", title:"Memahami Teks Informatif", desc:"Menemukan gagasan utama dan informasi rinci dari sebuah teks.", meta:"Analisis teks", target:"bacaan"}
+      {id:"xii-01",icon:"ت",tone:"green",tag:"مُفْرَدَات",title:"Pendidikan dan Teknologi",desc:"Memahami kosakata pendidikan, informasi, dan perkembangan teknologi.",duration:"20 menit",objectives:["Mengidentifikasi kosakata bertema pendidikan dan teknologi.","Memahami makna kata melalui konteks kalimat.","Menggunakan kosakata untuk menyampaikan pendapat sederhana."],concept:"Kosakata bertema teknologi dan pendidikan dapat digunakan untuk memahami teks informatif. Perhatikan hubungan kata dengan konteks pembahasan.",examples:[{ar:"تِكْنُولُوجِيَا",latin:"tiknūlūjiyā",meaning:"Teknologi."},{ar:"مَعْلُومَاتٌ",latin:"ma'lūmātun",meaning:"Informasi."},{ar:"تَعَلُّمٌ إِلِكْتُرُونِيٌّ",latin:"ta'allumun iliktrūniyyun",meaning:"Pembelajaran elektronik."}],activity:["Temukan kata kunci dari sebuah teks teknologi.","Gunakan tiga kosakata dalam kalimat.","Sampaikan manfaat teknologi untuk belajar."],reflection:"Bagaimana konteks membantu menebak arti kosakata baru?"},
+      {id:"xii-02",icon:"ص",tone:"gold",tag:"صَرْف",title:"Fi'il Madhi dan Mudhari'",desc:"Mengenali bentuk kata kerja lampau dan sedang/akan berlangsung.",duration:"25 menit",objectives:["Membedakan fi'il madhi dan mudhari'.","Mengidentifikasi perubahan bentuk pada contoh.","Menggunakan fi'il sesuai konteks waktu."],concept:"Fi'il madhi umumnya menunjukkan pekerjaan yang telah terjadi, sedangkan fi'il mudhari' menunjukkan pekerjaan yang sedang atau akan terjadi. Bentuk fi'il juga berubah mengikuti dhamir.",examples:[{ar:"كَتَبَ",latin:"kataba",meaning:"Dia laki-laki telah menulis."},{ar:"يَكْتُبُ",latin:"yaktubu",meaning:"Dia laki-laki sedang/akan menulis."},{ar:"ذَهَبَ — يَذْهَبُ",latin:"dzahaba — yadzhabu",meaning:"Telah pergi — sedang/akan pergi."}],activity:["Pasangkan bentuk madhi dan mudhari'.","Tentukan bentuk kata kerja dari kalimat.","Ubah dua contoh sesuai subjek yang diminta."],reflection:"Apa petunjuk yang dapat digunakan untuk membedakan fi'il madhi dan mudhari'?"},
+      {id:"xii-03",icon:"إ",tone:"lilac",tag:"نَحْو",title:"Kana dan Inna",desc:"Mengenali pengaruh kana dan inna terhadap susunan jumlah ismiyah.",duration:"25 menit",objectives:["Menjelaskan fungsi dasar kāna dan inna.","Mengidentifikasi isim dan khabar setelah keduanya.","Menganalisis contoh kalimat sederhana."],concept:"Dalam pembahasan dasar, kāna dan kelompoknya masuk pada jumlah ismiyah dan mengubah i'rab unsur tertentu. Inna dan kelompoknya juga memengaruhi i'rab isim dan khabar. Perhatikan contoh dan tanda i'rabnya.",examples:[{ar:"كَانَ الْجَوُّ جَمِيلًا",latin:"kānal-jawwu jamīlan",meaning:"Cuaca dahulu/ketika itu indah."},{ar:"إِنَّ الْعِلْمَ نَافِعٌ",latin:"innal-'ilma nāfi'un",meaning:"Sesungguhnya ilmu itu bermanfaat."},{ar:"إِنَّ الطَّالِبَ مُجْتَهِدٌ",latin:"innāṭ-ṭāliba mujtahidun",meaning:"Sesungguhnya siswa itu rajin."}],activity:["Bandingkan kalimat sebelum dan sesudah kāna/inna.","Tandai isim dan khabar.","Jelaskan perubahan harakat pada contoh."],reflection:"Apa perbedaan pengaruh dasar kāna dan inna terhadap isimnya?"},
+      {id:"xii-04",icon:"ق",tone:"green",tag:"قِرَاءَة",title:"Teks Informatif dan Opini",desc:"Menemukan gagasan utama, rincian informasi, dan pendapat dalam teks.",duration:"25 menit",objectives:["Menentukan gagasan utama dan informasi rinci.","Membedakan informasi dan pendapat sederhana.","Menyampaikan tanggapan berdasarkan isi bacaan."],concept:"Teks informatif menyajikan pengetahuan atau penjelasan. Saat membaca, perhatikan topik, kalimat utama, kata penghubung, dan ungkapan yang menunjukkan pendapat.",examples:[{ar:"فِي رَأْيِي",latin:"fī ra'yī",meaning:"Menurut pendapat saya."},{ar:"لِهٰذَا السَّبَبِ",latin:"li-hādzās-sababi",meaning:"Karena alasan ini."},{ar:"مِنْ نَاحِيَةٍ أُخْرَى",latin:"min nāḥiyatin ukhrā",meaning:"Di sisi lain."}],activity:["Baca teks dan tuliskan topiknya.","Pisahkan dua informasi dan satu pendapat.","Sampaikan tanggapan dengan alasan."],reflection:"Bagaimana cara membedakan fakta informasi dan pendapat penulis?"}
     ]
   },
   vocabulary: [
-    {arabic:"كِتَابٌ", translit:"kitābun", meaning:"Buku", category:"Sekolah"},
-    {arabic:"قَلَمٌ", translit:"qalamun", meaning:"Pulpen", category:"Sekolah"},
-    {arabic:"مَدْرَسَةٌ", translit:"madrasatun", meaning:"Sekolah", category:"Tempat"},
-    {arabic:"فَصْلٌ", translit:"faṣlun", meaning:"Kelas", category:"Tempat"},
-    {arabic:"مُعَلِّمٌ", translit:"mu'allimun", meaning:"Guru laki-laki", category:"Orang"},
-    {arabic:"طَالِبٌ", translit:"ṭālibun", meaning:"Siswa laki-laki", category:"Orang"},
-    {arabic:"مَكْتَبٌ", translit:"maktabun", meaning:"Meja / kantor", category:"Benda"},
-    {arabic:"بَابٌ", translit:"bābun", meaning:"Pintu", category:"Benda"}
+    {arabic:"كِتَابٌ",translit:"kitābun",meaning:"Buku",category:"Madrasah"},
+    {arabic:"قَلَمٌ",translit:"qalamun",meaning:"Pulpen",category:"Madrasah"},
+    {arabic:"مَدْرَسَةٌ",translit:"madrasatun",meaning:"Madrasah",category:"Madrasah"},
+    {arabic:"فَصْلٌ",translit:"faṣlun",meaning:"Kelas",category:"Madrasah"},
+    {arabic:"مُعَلِّمٌ",translit:"mu'allimun",meaning:"Guru laki-laki",category:"Madrasah"},
+    {arabic:"طَالِبٌ",translit:"ṭālibun",meaning:"Siswa laki-laki",category:"Madrasah"},
+    {arabic:"مَكْتَبٌ",translit:"maktabun",meaning:"Meja / kantor",category:"Madrasah"},
+    {arabic:"سَبُّورَةٌ",translit:"sabbūratun",meaning:"Papan tulis",category:"Madrasah"},
+    {arabic:"أُسْرَةٌ",translit:"usratun",meaning:"Keluarga",category:"Keluarga"},
+    {arabic:"أَبٌ",translit:"abun",meaning:"Ayah",category:"Keluarga"},
+    {arabic:"أُمٌّ",translit:"ummun",meaning:"Ibu",category:"Keluarga"},
+    {arabic:"أَخٌ",translit:"akhun",meaning:"Saudara laki-laki",category:"Keluarga"},
+    {arabic:"بَيْتٌ",translit:"baitun",meaning:"Rumah",category:"Tempat"},
+    {arabic:"مَسْجِدٌ",translit:"masjidun",meaning:"Masjid",category:"Tempat"},
+    {arabic:"سُوقٌ",translit:"sūqun",meaning:"Pasar",category:"Tempat"},
+    {arabic:"مَكْتَبَةٌ",translit:"maktabatun",meaning:"Perpustakaan",category:"Tempat"},
+    {arabic:"يَقْرَأُ",translit:"yaqra'u",meaning:"Dia membaca",category:"Kegiatan"},
+    {arabic:"يَكْتُبُ",translit:"yaktubu",meaning:"Dia menulis",category:"Kegiatan"},
+    {arabic:"يَذْهَبُ",translit:"yadzhabu",meaning:"Dia pergi",category:"Kegiatan"},
+    {arabic:"يَدْرُسُ",translit:"yadrusu",meaning:"Dia belajar",category:"Kegiatan"},
+    {arabic:"صَدِيقٌ",translit:"ṣadīqun",meaning:"Teman",category:"Sosial"},
+    {arabic:"مُجْتَهِدٌ",translit:"mujtahidun",meaning:"Rajin",category:"Sifat"},
+    {arabic:"جَمِيلٌ",translit:"jamīlun",meaning:"Indah / bagus",category:"Sifat"},
+    {arabic:"كَبِيرٌ",translit:"kabīrun",meaning:"Besar",category:"Sifat"},
+    {arabic:"صَغِيرٌ",translit:"ṣaghīrun",meaning:"Kecil",category:"Sifat"},
+    {arabic:"مَعْلُومَاتٌ",translit:"ma'lūmātun",meaning:"Informasi",category:"Teknologi"},
+    {arabic:"حَاسُوبٌ",translit:"ḥāsūbun",meaning:"Komputer",category:"Teknologi"},
+    {arabic:"هَاتِفٌ",translit:"hātifun",meaning:"Telepon",category:"Teknologi"},
+    {arabic:"إِنْتَرْنِتٌ",translit:"intarnitun",meaning:"Internet",category:"Teknologi"},
+    {arabic:"تَعَلُّمٌ",translit:"ta'allumun",meaning:"Pembelajaran",category:"Pendidikan"}
   ],
-  quiz: [
-    {question:'مَا مَعْنَى كَلِمَةِ "كِتَابٌ"؟', instruction:"Pilih arti kata yang benar.", options:["Buku","Meja","Pintu"], answer:0, explanation:"كِتَابٌ berarti buku."},
-    {question:'مَا مُضَادُّ كَلِمَةِ "كَبِيرٌ"؟', instruction:"Pilih kata yang memiliki arti berlawanan.", options:["طَوِيلٌ (tinggi/panjang)","صَغِيرٌ (kecil)","جَمِيلٌ (indah)"], answer:1, explanation:"كَبِيرٌ berarti besar, sedangkan صَغِيرٌ berarti kecil."},
-    {question:'أَيُّ الْكَلِمَاتِ اسْمٌ؟', instruction:"Manakah yang termasuk isim?", options:["يَكْتُبُ","فِي","مَدْرَسَةٌ"], answer:2, explanation:"مَدْرَسَةٌ (sekolah) merupakan isim atau kata benda."},
-    {question:'مَا مَعْنَى "أَنَا أَقْرَأُ"؟', instruction:"Pilih terjemahan kalimat yang tepat.", options:["Saya sedang membaca","Saya telah menulis","Dia sedang belajar"], answer:0, explanation:"أَنَا berarti saya dan أَقْرَأُ berarti saya membaca."},
-    {question:'أَيْنَ يَدْرُسُ الطَّالِبُ؟', instruction:"Pilih jawaban yang paling sesuai: Di mana siswa belajar?", options:["فِي الْبَيْتِ (di rumah)","فِي الْمَدْرَسَةِ (di sekolah)","فِي السُّوقِ (di pasar)"], answer:1, explanation:"فِي الْمَدْرَسَةِ berarti di sekolah."}
-  ]
+  grammar: {
+    X: [
+      {arabic:"اِسْمٌ",title:"Isim",type:"KALIMAH",desc:"Kata yang menunjukkan nama, benda, orang, tempat, atau makna.",example:"كِتَابٌ — مَدْرَسَةٌ",meaning:"Buku — madrasah"},
+      {arabic:"فِعْلٌ",title:"Fi'il",type:"KALIMAH",desc:"Kata yang menunjukkan pekerjaan atau peristiwa yang berkaitan dengan waktu.",example:"كَتَبَ — يَقْرَأُ",meaning:"Telah menulis — sedang membaca"},
+      {arabic:"حَرْفٌ",title:"Huruf",type:"KALIMAH",desc:"Kata tugas yang maknanya tampak ketika dirangkai dengan kata lain.",example:"فِي — مِنْ — إِلَى",meaning:"Di — dari — ke"}
+    ],
+    XI: [
+      {arabic:"مُبْتَدَأٌ وَخَبَرٌ",title:"Mubtada dan Khabar",type:"جُمْلَةٌ اِسْمِيَّةٌ",desc:"Mubtada menjadi pokok pembicaraan, sedangkan khabar memberikan informasi tentangnya.",example:"الْعِلْمُ نَافِعٌ",meaning:"Ilmu itu bermanfaat."},
+      {arabic:"نَعْتٌ وَمَنْعُوتٌ",title:"Na'at dan Man'ut",type:"التَّرْكِيبُ",desc:"Na'at menerangkan sifat man'ut. Perhatikan kesesuaian bentuk keduanya.",example:"الْكِتَابُ الْجَدِيدُ",meaning:"Buku yang baru."},
+      {arabic:"إِضَافَةٌ",title:"Idhafah",type:"التَّرْكِيبُ",desc:"Susunan dua isim yang membentuk hubungan penyandaran atau kepemilikan.",example:"كِتَابُ الطَّالِبِ",meaning:"Buku milik siswa."}
+    ],
+    XII: [
+      {arabic:"الْمَاضِي وَالْمُضَارِعُ",title:"Fi'il Madhi dan Mudhari'",type:"الصَّرْفُ",desc:"Membedakan kata kerja berdasarkan waktu terjadinya pekerjaan.",example:"كَتَبَ — يَكْتُبُ",meaning:"Telah menulis — sedang/akan menulis."},
+      {arabic:"كَانَ وَإِنَّ",title:"Kana dan Inna",type:"النَّوَاسِخُ",desc:"Memahami pengaruh kāna dan inna terhadap unsur jumlah ismiyah.",example:"كَانَ الْجَوُّ جَمِيلًا",meaning:"Cuaca ketika itu indah."},
+      {arabic:"الضَّمَائِرُ",title:"Dhamir",type:"الصَّرْفُ / النَّحْوُ",desc:"Mengenali kata ganti dan penggunaannya dalam kalimat.",example:"أَنَا — نَحْنُ — هُوَ",meaning:"Saya — kami/kita — dia laki-laki"}
+    ]
+  },
+  readings: [
+    {level:"KELAS X",title:"يَوْمِي فِي الْمَدْرَسَةِ",arabic:"أَذْهَبُ إِلَى الْمَدْرَسَةِ فِي الصَّبَاحِ. أَلْتَقِي بِأَصْدِقَائِي فِي الْفَصْلِ. أَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ وَالْمَوَادَّ الْأُخْرَى. أُحِبُّ مَدْرَسَتِي كَثِيرًا.",translation:"Saya pergi ke madrasah pada pagi hari. Saya bertemu teman-teman di kelas. Saya belajar Bahasa Arab dan mata pelajaran lainnya. Saya sangat menyukai madrasah saya."},
+    {level:"KELAS XI",title:"زِيَارَةٌ إِلَى الْمَكْتَبَةِ",arabic:"ذَهَبْتُ مَعَ أَصْدِقَائِي إِلَى الْمَكْتَبَةِ بَعْدَ الدَّرْسِ. قَرَأْنَا كُتُبًا مُفِيدَةً وَبَحَثْنَا عَنْ مَعْلُومَاتٍ جَدِيدَةٍ. الْمَكْتَبَةُ مَكَانٌ مُهِمٌّ لِطَلَبِ الْعِلْمِ.",translation:"Saya pergi bersama teman-teman ke perpustakaan setelah pelajaran. Kami membaca buku-buku bermanfaat dan mencari informasi baru. Perpustakaan adalah tempat penting untuk menuntut ilmu."},
+    {level:"KELAS XII",title:"التِّكْنُولُوجِيَا وَالتَّعَلُّمُ",arabic:"تُسَاعِدُ التِّكْنُولُوجِيَا الطُّلَّابَ عَلَى الْحُصُولِ عَلَى الْمَعْلُومَاتِ. يُمْكِنُهُمْ قِرَاءَةُ الْكُتُبِ وَمُشَاهَدَةُ الدُّرُوسِ عَبْرَ الْإِنْتَرْنِتِ. وَلٰكِنْ يَجِبُ اسْتِخْدَامُهَا بِحِكْمَةٍ.",translation:"Teknologi membantu para siswa memperoleh informasi. Mereka dapat membaca buku dan menyaksikan pelajaran melalui internet. Akan tetapi, teknologi harus digunakan dengan bijaksana."}
+  ],
+  quiz: {
+    X: [
+      {question:"مَا مَعْنَى كِتَابٌ؟",instruction:"Pilih arti kosakata yang tepat.",options:["Buku","Pintu","Kelas"],answer:0,explanation:"كِتَابٌ berarti buku."},
+      {question:"أَيُّ الْكَلِمَاتِ اِسْمٌ؟",instruction:"Pilih kata yang termasuk isim.",options:["يَكْتُبُ","مَدْرَسَةٌ","فِي"],answer:1,explanation:"مَدْرَسَةٌ merupakan isim atau kata benda."},
+      {question:"مَا مَعْنَى أَنَا؟",instruction:"Pilih arti dhamir berikut.",options:["Kamu","Saya","Dia"],answer:1,explanation:"أَنَا berarti saya."},
+      {question:"أَيُّ الْكَلِمَاتِ فِعْلٌ؟",instruction:"Pilih kata kerja.",options:["قَلَمٌ","مِنْ","يَقْرَأُ"],answer:2,explanation:"يَقْرَأُ merupakan fi'il mudhari'."},
+      {question:"مَا مَعْنَى فِي الْفَصْلِ؟",instruction:"Pilih arti frasa berikut.",options:["Di kelas","Dari rumah","Ke pasar"],answer:0,explanation:"فِي الْفَصْلِ berarti di kelas."}
+    ],
+    XI: [
+      {question:"فِي جُمْلَةِ الطَّالِبُ مُجْتَهِدٌ، أَيْنَ الْخَبَرُ؟",instruction:"Tentukan khabar pada jumlah ismiyah.",options:["الطَّالِبُ","مُجْتَهِدٌ","Tidak ada"],answer:1,explanation:"مُجْتَهِدٌ adalah khabar yang menerangkan الطَّالِبُ."},
+      {question:"مَا مَعْنَى كِتَابُ الطَّالِبِ؟",instruction:"Pilih arti susunan idhafah.",options:["Buku siswa","Siswa rajin","Buku baru"],answer:0,explanation:"كِتَابُ الطَّالِبِ berarti buku milik siswa."},
+      {question:"مَا وَظِيفَةُ النَّعْتِ؟",instruction:"Pilih fungsi na'at.",options:["Menunjukkan waktu","Menerangkan sifat man'ut","Menghubungkan dua kalimat"],answer:1,explanation:"Na'at berfungsi menerangkan sifat man'ut."},
+      {question:"أَيُّ الْجُمَلِ جُمْلَةٌ اِسْمِيَّةٌ؟",instruction:"Pilih jumlah ismiyah.",options:["يَذْهَبُ الطَّالِبُ","الْبَيْتُ كَبِيرٌ","اِقْرَأِ الْكِتَابَ"],answer:1,explanation:"الْبَيْتُ كَبِيرٌ diawali isim dan menjadi jumlah ismiyah."},
+      {question:"مَا مَعْنَى صَدِيقٌ؟",instruction:"Pilih arti kosakata.",options:["Teman","Guru","Keluarga"],answer:0,explanation:"صَدِيقٌ berarti teman."}
+    ],
+    XII: [
+      {question:"مَا زَمَنُ الْفِعْلِ كَتَبَ؟",instruction:"Tentukan bentuk waktu fi'il.",options:["Madhi","Mudhari'","Amar"],answer:0,explanation:"كَتَبَ adalah fi'il madhi yang menunjukkan pekerjaan telah terjadi."},
+      {question:"مَا مَعْنَى يَكْتُبُ؟",instruction:"Pilih arti yang tepat.",options:["Dia telah menulis","Dia sedang/akan menulis","Tulislah!"],answer:1,explanation:"يَكْتُبُ adalah fi'il mudhari'."},
+      {question:"إِنَّ الطَّالِبَ مُجْتَهِدٌ. مَا اسْمُ إِنَّ؟",instruction:"Identifikasi isim inna.",options:["إِنَّ","الطَّالِبَ","مُجْتَهِدٌ"],answer:1,explanation:"الطَّالِبَ adalah isim inna dan dibaca manshub."},
+      {question:"مَا مَعْنَى فِي رَأْيِي؟",instruction:"Pilih arti ungkapan.",options:["Pada masa lalu","Menurut pendapat saya","Di sisi lain"],answer:1,explanation:"فِي رَأْيِي berarti menurut pendapat saya."},
+      {question:"أَيُّ الْكَلِمَاتِ ضَمِيرٌ؟",instruction:"Pilih kata ganti.",options:["مَدْرَسَةٌ","نَحْنُ","يَكْتُبُ"],answer:1,explanation:"نَحْنُ adalah dhamir yang berarti kami/kita."}
+    ]
+  }
 };

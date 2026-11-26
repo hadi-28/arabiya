@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="ARABIYA - Platform belajar Bahasa Arab interaktif untuk Madrasah Aliyah kelas X, XI, dan XII.">
+  <meta name="description" content="ARABIYA 2.0 — ruang belajar Bahasa Arab interaktif untuk Madrasah Aliyah kelas X, XI, dan XII.">
   <meta name="theme-color" content="#123c35">
-  <title>ARABIYA — Belajar Bahasa Arab Lebih Menyenangkan</title>
- <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css">
+  <title>ARABIYA 2.0 — Arabic Learning Space</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div class="topbar">
     <div class="container topbar-inner">
-      <span>منصة تعلّم اللغة العربية</span>
-      <span>Platform belajar Bahasa Arab untuk Madrasah Aliyah</span>
+      <span lang="ar" dir="rtl">مَنْ جَدَّ وَجَدَ</span>
+      <span>Ruang belajar Bahasa Arab Madrasah Aliyah</span>
     </div>
   </div>
 
@@ -21,16 +21,17 @@
     <div class="container nav-wrap">
       <a class="brand" href="#beranda" aria-label="ARABIYA beranda">
         <span class="brand-mark">ع</span>
-        <span class="brand-copy"><strong>ARABIYA</strong><small>Arabic Learning Space</small></span>
+        <span class="brand-copy"><strong>ARABIYA</strong><small>Arabic Learning Space <b>2.0</b></small></span>
       </a>
       <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">☰</button>
-      <nav class="main-nav" id="mainNav">
+      <nav class="main-nav" id="mainNav" aria-label="Navigasi utama">
         <a class="nav-link active" href="#beranda">Beranda</a>
-        <a class="nav-link" href="#kelas">Materi</a>
+        <a class="nav-link" href="#materi">Materi</a>
         <a class="nav-link" href="#kosakata">Kosakata</a>
         <a class="nav-link" href="#qawaid">Qawaid</a>
+        <a class="nav-link" href="#bacaan">Bacaan</a>
         <a class="nav-link" href="#latihan">Latihan</a>
-        <a class="nav-link nav-cta" href="#mulai">Mulai Belajar <span>↗</span></a>
+        <a class="nav-link nav-cta" href="#materi">Mulai Belajar <span>↗</span></a>
       </nav>
     </div>
   </header>
@@ -41,15 +42,15 @@
       <div class="container hero-grid">
         <div class="hero-copy">
           <div class="eyebrow"><span class="eyebrow-dot"></span> RUANG BELAJAR BAHASA ARAB MA</div>
-          <h1>Bahasa Arab jadi lebih <em>mudah</em> dan menyenangkan.</h1>
-          <p class="hero-desc">Jelajahi kosakata, pahami kaidah, baca teks, dan uji kemampuanmu melalui pengalaman belajar yang interaktif.</p>
+          <h1>Belajar Bahasa Arab, <em>selangkah</em> lebih percaya diri.</h1>
+          <p class="hero-desc">Jelajahi materi kelas X, XI, dan XII. Pelajari kosakata, pahami qawaid, baca teks, lalu uji pemahamanmu melalui latihan interaktif.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#kelas">Jelajahi Materi <span>→</span></a>
+            <a class="btn btn-primary" href="#materi">Jelajahi Materi <span>→</span></a>
             <a class="btn btn-ghost" href="#latihan"><span class="play-icon">▶</span> Coba latihan</a>
           </div>
           <div class="hero-proof">
             <div class="proof-avatars"><span>ط</span><span>ع</span><span>ب</span></div>
-            <div><strong>Belajar selangkah demi selangkah</strong><small>Untuk kelas X, XI, dan XII MA</small></div>
+            <div><strong>Belajar sesuai jenjangmu</strong><small>Materi bertahap untuk kelas X, XI, dan XII MA</small></div>
           </div>
         </div>
         <div class="hero-visual">
@@ -57,14 +58,14 @@
           <div class="hero-orbit orbit-two"></div>
           <div class="arabic-card">
             <span class="card-label">KATA HARI INI</span>
-            <div class="arabic-word" lang="ar" dir="rtl">مَدْرَسَةٌ</div>
-            <div class="word-translit">madrasatun</div>
-            <div class="word-meaning">Sekolah</div>
-            <button class="sound-button" data-speak="مَدْرَسَةٌ" aria-label="Dengarkan pengucapan">🔊 Dengarkan</button>
+            <div class="arabic-word" lang="ar" dir="rtl">مَعْرِفَةٌ</div>
+            <div class="word-translit">ma'rifatun</div>
+            <div class="word-meaning">Pengetahuan</div>
+            <button class="sound-button" data-speak="مَعْرِفَةٌ" aria-label="Dengarkan pengucapan">🔊 Dengarkan</button>
           </div>
-          <div class="floating-note note-top"><span>✦</span><div><strong>مُمْتَازٌ!</strong><small>Kerja bagus!</small></div></div>
-          <div class="floating-note note-bottom"><span class="note-icon">✓</span><div><strong>1 materi selesai</strong><small>Terus pertahankan!</small></div></div>
-          <div class="hero-stamp">اَلْعَرَبِيَّةُ<br><small>لغة جميلة</small></div>
+          <div class="floating-note note-top"><span>✦</span><div><strong lang="ar">أَحْسَنْتَ!</strong><small>Terus berlatih!</small></div></div>
+          <div class="floating-note note-bottom"><span class="note-icon">✓</span><div><strong>Progres tersimpan</strong><small>Di perangkatmu</small></div></div>
+          <div class="hero-stamp" lang="ar">اَلْعَرَبِيَّةُ<br><small>لغة جميلة</small></div>
         </div>
       </div>
       <div class="hero-bottom container">
@@ -73,78 +74,52 @@
       </div>
     </section>
 
-    <section class="stats-strip">
+    <section class="stats-strip" aria-label="Ringkasan fitur">
       <div class="container stats-grid">
         <div class="stat-item"><strong>3</strong><span>Jenjang kelas</span></div>
-        <div class="stat-item"><strong>4</strong><span>Keterampilan bahasa</span></div>
-        <div class="stat-item"><strong>∞</strong><span>Kesempatan berlatih</span></div>
+        <div class="stat-item"><strong id="lessonTotal">12</strong><span>Topik belajar</span></div>
+        <div class="stat-item"><strong id="vocabTotal">30+</strong><span>Kosakata tematik</span></div>
         <div class="stat-note"><span class="sparkle">✳</span> Sedikit demi sedikit, menjadi mahir.</div>
       </div>
     </section>
 
-    <section class="section section-soft" id="kelas">
+    <section class="section section-soft" id="materi">
       <div class="container">
         <div class="section-heading">
           <div>
             <div class="eyebrow">PETA PEMBELAJARAN</div>
             <h2>Mulai dari kelasmu.</h2>
-            <p>Pilih jenjang untuk menemukan materi yang sesuai dengan perjalanan belajarmu.</p>
+            <p>Pilih kelas untuk melihat topik, tujuan belajar, contoh, dan aktivitas pada setiap materi.</p>
           </div>
-          <a class="text-link" href="#kosakata">Lihat alat belajar <span>↗</span></a>
+          <span class="curriculum-note">Rancangan materi MA • dapat disesuaikan dengan ATP madrasah</span>
         </div>
         <div class="class-tabs" role="tablist" aria-label="Pilih kelas">
-          <button class="class-tab active" data-class="X" role="tab" aria-selected="true">Kelas X <small>Dasar</small></button>
-          <button class="class-tab" data-class="XI" role="tab" aria-selected="false">Kelas XI <small>Menengah</small></button>
-          <button class="class-tab" data-class="XII" role="tab" aria-selected="false">Kelas XII <small>Lanjutan</small></button>
+          <button class="class-tab active" data-class="X" role="tab" aria-selected="true">Kelas X <small>Fase E</small></button>
+          <button class="class-tab" data-class="XI" role="tab" aria-selected="false">Kelas XI <small>Fase F</small></button>
+          <button class="class-tab" data-class="XII" role="tab" aria-selected="false">Kelas XII <small>Fase F</small></button>
         </div>
-        <div class="course-grid" id="courseGrid">
-          <article class="course-card course-featured">
-            <div class="course-icon icon-green">أ</div>
-            <div class="course-meta"><span class="tag">MUFRODAT</span><span>01</span></div>
-            <h3>Kosakata di Sekolah</h3>
-            <p>Mengenal nama benda, tempat, dan aktivitas yang ada di lingkungan sekolah.</p>
-            <div class="course-bottom"><span>8 kosakata inti</span><a href="#kosakata" aria-label="Pelajari kosakata">→</a></div>
-          </article>
-          <article class="course-card">
-            <div class="course-icon icon-gold">ن</div>
-            <div class="course-meta"><span class="tag tag-gold">QAWAID</span><span>02</span></div>
-            <h3>Isim, Fi'il, dan Huruf</h3>
-            <p>Memahami tiga kelompok kata sebagai dasar membaca kalimat Arab.</p>
-            <div class="course-bottom"><span>Konsep dasar</span><a href="#qawaid" aria-label="Pelajari qawaid">→</a></div>
-          </article>
-          <article class="course-card">
-            <div class="course-icon icon-lilac">ق</div>
-            <div class="course-meta"><span class="tag tag-lilac">QIRA'AH</span><span>03</span></div>
-            <h3>Hobi dan Kegiatan</h3>
-            <p>Membaca teks pendek dan menemukan informasi penting di dalamnya.</p>
-            <div class="course-bottom"><span>1 teks bacaan</span><a href="#bacaan" aria-label="Baca teks">→</a></div>
-          </article>
+        <div class="course-toolbar">
+          <div><strong id="classHeading">Kelas X</strong><span id="classSubheading">Fondasi kosakata dan struktur sederhana</span></div>
+          <span class="course-count" id="courseCount">4 topik</span>
         </div>
-        <p class="content-note">Materi di atas merupakan contoh awal. Guru atau pengelola dapat menyesuaikan urutan dan isi dengan ATP, buku ajar, serta kurikulum madrasah.</p>
+        <div class="course-grid" id="courseGrid" aria-live="polite"></div>
+        <p class="content-note">Catatan: topik pada website merupakan rancangan bahan belajar awal, bukan kutipan daftar bab resmi. Guru dapat menyesuaikan urutan, kedalaman, dan asesmen dengan CP, ATP, buku ajar, serta konteks madrasah.</p>
       </div>
     </section>
 
-    <section class="section" id="mulai">
+    <section class="section" id="progres">
       <div class="container">
         <div class="section-heading">
-          <div><div class="eyebrow">RUANG EKSPLORASI</div><h2>Belajar dengan caramu.</h2><p>Gunakan fitur berikut untuk memperkaya pengalaman belajar Bahasa Arab.</p></div>
+          <div><div class="eyebrow">RUANG KEMAJUAN</div><h2>Setiap langkah berarti.</h2><p>Progres disimpan secara lokal di browser yang kamu gunakan.</p></div>
+          <span class="progress-caption">DASHBOARD BELAJAR</span>
         </div>
-        <div class="feature-grid">
-          <a class="feature-card feature-dark" href="#kosakata">
-            <div class="feature-top"><span class="feature-symbol">ع</span><span class="feature-arrow">↗</span></div>
-            <div><span class="feature-kicker">01 / VOCABULARY</span><h3>Vocabulary<br>Master</h3><p>Tambah perbendaharaan kata dengan flashcard dan audio.</p></div>
-            <div class="feature-decoration arabic-decoration" lang="ar">مُفْرَدَات</div>
-          </a>
-          <a class="feature-card feature-cream" href="#qawaid">
-            <div class="feature-top"><span class="feature-symbol">ق</span><span class="feature-arrow">↗</span></div>
-            <div><span class="feature-kicker">02 / GRAMMAR</span><h3>Qawaid<br>Corner</h3><p>Kenali pola kalimat dan kaidah Bahasa Arab.</p></div>
-            <div class="feature-decoration grammar-decoration">نَحْوٌ<br>صَرْفٌ</div>
-          </a>
-          <a class="feature-card feature-lilac" href="#latihan">
-            <div class="feature-top"><span class="feature-symbol">✳</span><span class="feature-arrow">↗</span></div>
-            <div><span class="feature-kicker">03 / PRACTICE</span><h3>Quiz &<br>Challenge</h3><p>Uji pemahamanmu dan kumpulkan poin belajar.</p></div>
-            <div class="feature-decoration quiz-decoration">١ ٢ ٣</div>
-          </a>
+        <div class="progress-dashboard">
+          <div class="progress-main">
+            <div class="progress-ring" id="progressRing"><div><strong id="progressPercent">0%</strong><small>selesai</small></div></div>
+            <div class="progress-copy"><span class="eyebrow">PERJALANAN BELAJARMU</span><h3 id="progressTitle">Ayo mulai belajar!</h3><p id="progressDescription">Selesaikan materi untuk melihat perkembangan belajarmu di sini.</p><div class="progress-track"><span id="progressBar"></span></div></div>
+          </div>
+          <div class="progress-stat"><span class="progress-stat-icon">✓</span><strong id="completedCount">0</strong><small>Materi selesai</small></div>
+          <div class="progress-stat"><span class="progress-stat-icon">✦</span><strong id="savedScore">0</strong><small>Poin latihan</small></div>
         </div>
       </div>
     </section>
@@ -152,24 +127,23 @@
     <section class="section section-dark" id="kosakata">
       <div class="container vocab-layout">
         <div class="vocab-intro">
-          <div class="eyebrow eyebrow-light">KATA BARU SETIAP HARI</div>
+          <div class="eyebrow eyebrow-light">مُفْرَدَاتٌ / KOSAKATA</div>
           <h2>Perkaya kosakata,<br><em>perluas dunia.</em></h2>
-          <p>Kenali kata, dengarkan pengucapannya, lalu coba ingat kembali artinya. Mulai dari kosakata yang dekat dengan kehidupan sehari-hari.</p>
-          <div class="vocab-search">
-            <span>⌕</span><input id="vocabSearch" type="search" placeholder="Cari kosakata atau artinya..." aria-label="Cari kosakata">
-          </div>
-          <div class="vocab-count"><span id="vocabCount">8</span> kosakata tersedia</div>
+          <p>Gunakan kartu belajar untuk mengingat kata, melihat arti, mencari kosakata berdasarkan tema, dan mendengarkan pelafalannya.</p>
+          <div class="vocab-search"><span>⌕</span><input id="vocabSearch" type="search" placeholder="Cari Arab, latin, arti, atau tema..." aria-label="Cari kosakata"></div>
+          <div class="vocab-count"><span id="vocabCount">0</span> kosakata ditemukan</div>
+          <div class="vocab-categories" id="vocabCategories" aria-label="Filter tema kosakata"></div>
         </div>
         <div class="vocab-workspace">
           <div class="flashcard" id="flashcard" tabindex="0" role="button" aria-label="Balik kartu kosakata">
-            <div class="flashcard-top"><span>FLASHCARD</span><span id="flashIndex">01 / 08</span></div>
+            <div class="flashcard-top"><span>FLASHCARD</span><span id="flashIndex">01 / 30</span></div>
             <div class="flashcard-content">
               <span class="flash-hint" id="flashHint">Bahasa Arab</span>
               <div class="flash-arabic" id="flashArabic" lang="ar" dir="rtl">كِتَابٌ</div>
               <div class="flash-translit" id="flashTranslit">kitābun</div>
-              <div class="flash-meaning" id="flashMeaning">Buku</div>
+              <div class="flash-meaning" id="flashMeaning">•••</div>
             </div>
-            <div class="flashcard-bottom"><span>↻ Klik kartu untuk membalik</span><button class="sound-button sound-light" id="flashSound" data-speak="كِتَابٌ">🔊</button></div>
+            <div class="flashcard-bottom"><span>↻ Klik kartu untuk membalik</span><button class="sound-button sound-light" id="flashSound" data-speak="كِتَابٌ" aria-label="Dengarkan kosakata">🔊</button></div>
           </div>
           <div class="flash-controls">
             <button class="round-btn" id="prevCard" aria-label="Kosakata sebelumnya">←</button>
@@ -184,83 +158,70 @@
     <section class="section section-soft" id="qawaid">
       <div class="container">
         <div class="section-heading">
-          <div><div class="eyebrow">MENGENAL STRUKTUR BAHASA</div><h2>Qawaid tanpa terasa rumit.</h2><p>Pahami dasar kaidah melalui contoh sederhana dan dekat dengan keseharian.</p></div>
-          <span class="arabic-side" lang="ar">قَوَاعِدُ اللُّغَةِ</span>
+          <div><div class="eyebrow">قَوَاعِدُ اللُّغَةِ / KAIDAH BAHASA</div><h2>Qawaid tanpa terasa rumit.</h2><p>Pilih kelas untuk melihat ringkasan konsep Nahwu dan Sharaf beserta contoh penggunaannya.</p></div>
+          <span class="arabic-side" lang="ar">نَحْوٌ وَصَرْفٌ</span>
         </div>
-        <div class="grammar-grid">
-          <article class="grammar-card">
-            <span class="grammar-number">01</span><span class="grammar-type">KALIMAH</span>
-            <h3>اِسْمٌ</h3><h4>Isim</h4>
-            <p>Kata yang menunjukkan nama orang, benda, tempat, atau makna.</p>
-            <div class="grammar-example" lang="ar" dir="rtl">مَدْرَسَةٌ — كِتَابٌ</div>
-            <small>Sekolah — Buku</small>
-          </article>
-          <article class="grammar-card grammar-card-active">
-            <span class="grammar-number">02</span><span class="grammar-type">KALIMAH</span>
-            <h3>فِعْلٌ</h3><h4>Fi'il</h4>
-            <p>Kata yang menunjukkan suatu pekerjaan atau peristiwa.</p>
-            <div class="grammar-example" lang="ar" dir="rtl">كَتَبَ — يَقْرَأُ</div>
-            <small>Telah menulis — Sedang membaca</small>
-          </article>
-          <article class="grammar-card">
-            <span class="grammar-number">03</span><span class="grammar-type">KALIMAH</span>
-            <h3>حَرْفٌ</h3><h4>Huruf</h4>
-            <p>Kata tugas yang maknanya tampak ketika dirangkai dengan kata lain.</p>
-            <div class="grammar-example" lang="ar" dir="rtl">فِي — مِنْ — إِلَى</div>
-            <small>Di dalam — Dari — Ke</small>
-          </article>
+        <div class="grammar-tabs" role="tablist" aria-label="Pilih kelas qawaid">
+          <button class="grammar-tab active" data-grammar-class="X">Kelas X</button>
+          <button class="grammar-tab" data-grammar-class="XI">Kelas XI</button>
+          <button class="grammar-tab" data-grammar-class="XII">Kelas XII</button>
         </div>
-        <div class="grammar-tip"><span>✦</span><p><strong>Tips belajar:</strong> Coba temukan isim, fi'il, dan huruf dalam satu kalimat. Memahami fungsi kata akan membantumu membaca teks Arab dengan lebih baik.</p></div>
-      </div>
-    </section>
-
-    <section class="section quiz-section" id="latihan">
-      <div class="container quiz-layout">
-        <div class="quiz-intro">
-          <div class="eyebrow">UJI PEMAHAMANMU</div>
-          <h2>Satu pertanyaan,<br><em>satu langkah maju.</em></h2>
-          <p>Kerjakan kuis singkat berikut. Pilih jawaban yang paling tepat dan lihat pembahasannya setelah menjawab.</p>
-          <div class="quiz-progress-wrap"><div class="quiz-progress-label"><span>PROGRES LATIHAN</span><strong id="quizProgressText">0 / 5</strong></div><div class="progress-track"><span id="quizProgressBar"></span></div></div>
-          <div class="score-pill">✦ <span id="scoreValue">0</span> poin terkumpul</div>
-        </div>
-        <div class="quiz-panel">
-          <div class="quiz-panel-head"><span>ARABIC MINI QUIZ</span><span id="questionNumber">PERTANYAAN 01</span></div>
-          <div class="quiz-question" id="quizQuestion" lang="ar" dir="rtl">مَا مَعْنَى كَلِمَةِ "كِتَابٌ"؟</div>
-          <p class="quiz-instruction" id="quizInstruction">Pilih arti kata yang benar.</p>
-          <div class="quiz-options" id="quizOptions">
-            <button class="quiz-option" data-answer="A"><span>A</span> Buku</button>
-            <button class="quiz-option" data-answer="B"><span>B</span> Meja</button>
-            <button class="quiz-option" data-answer="C"><span>C</span> Pintu</button>
-          </div>
-          <div class="quiz-feedback" id="quizFeedback" aria-live="polite"></div>
-          <div class="quiz-panel-footer"><span id="quizHint">Pilih satu jawaban untuk melanjutkan.</span><button class="btn btn-primary btn-small" id="checkAnswer" disabled>Periksa jawaban</button></div>
-        </div>
+        <div class="grammar-grid" id="grammarGrid"></div>
+        <div class="grammar-tip"><span>✦</span><p><strong>Tips belajar:</strong> Perhatikan fungsi kata di dalam kalimat. Jangan hanya menghafal istilah; temukan contoh dan gunakan dalam kalimat sederhana.</p></div>
       </div>
     </section>
 
     <section class="section reading-section" id="bacaan">
       <div class="container reading-layout">
         <div class="reading-copy">
-          <div class="eyebrow">READING CORNER / الْقِرَاءَةُ</div>
+          <div class="eyebrow">الْقِرَاءَةُ / READING CORNER</div>
           <h2>Baca, pahami,<br><em>temukan makna.</em></h2>
-          <p>Latih kemampuan membaca melalui teks singkat. Perhatikan kosakata dan pahami gagasan utama dari bacaan.</p>
-          <div class="reading-tags"><span>QIRA'AH</span><span>PEMAHAMAN TEKS</span><span>PEMULA</span></div>
+          <p>Latih kemampuan membaca melalui teks tematik. Baca teks Arab, dengarkan pelafalan, lalu buka terjemahan untuk memeriksa pemahaman.</p>
+          <label class="select-label" for="readingSelect">Pilih bacaan</label>
+          <select id="readingSelect" class="reading-select"></select>
+          <div class="reading-tags"><span>QIRA'AH</span><span>PEMAHAMAN TEKS</span><span>TERJEMAHAN</span></div>
         </div>
         <article class="reading-card">
-          <div class="reading-card-head"><span>نَصٌّ قَصِيرٌ</span><span>01 / 01</span></div>
-          <h3 class="reading-title" lang="ar" dir="rtl">يَوْمِي فِي الْمَدْرَسَةِ</h3>
-          <p class="arabic-paragraph" lang="ar" dir="rtl">أَذْهَبُ إِلَى الْمَدْرَسَةِ فِي الصَّبَاحِ. أَلْتَقِي بِأَصْدِقَائِي فِي الْفَصْلِ. أَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ وَالْمَوَادَّ الْأُخْرَى. أُحِبُّ مَدْرَسَتِي كَثِيرًا.</p>
-          <button class="translation-toggle" id="translationToggle">Tampilkan terjemahan <span>＋</span></button>
-          <div class="translation-content" id="translationContent" hidden>Saya pergi ke sekolah pada pagi hari. Saya bertemu teman-teman di kelas. Saya belajar Bahasa Arab dan mata pelajaran lainnya. Saya sangat menyukai sekolah saya.</div>
-          <div class="reading-footer"><span>💡 Baca perlahan dan perhatikan maknanya.</span><button class="sound-button sound-dark" data-speak="أَذْهَبُ إِلَى الْمَدْرَسَةِ فِي الصَّبَاحِ. أَلْتَقِي بِأَصْدِقَائِي فِي الْفَصْلِ. أَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ وَالْمَوَادَّ الْأُخْرَى. أُحِبُّ مَدْرَسَتِي كَثِيرًا.">🔊 Dengarkan</button></div>
+          <div class="reading-card-head"><span>نَصٌّ قَصِيرٌ</span><span id="readingLevel">KELAS X</span></div>
+          <h3 class="reading-title" id="readingTitle" lang="ar" dir="rtl"></h3>
+          <p class="arabic-paragraph" id="readingArabic" lang="ar" dir="rtl"></p>
+          <button class="translation-toggle" id="translationToggle" aria-expanded="false">Tampilkan terjemahan <span>＋</span></button>
+          <div class="translation-content" id="translationContent" hidden></div>
+          <div class="reading-footer"><span>💡 Baca perlahan dan perhatikan maknanya.</span><button class="sound-button sound-dark" id="readingSound" data-speak="">🔊 Dengarkan</button></div>
         </article>
+      </div>
+    </section>
+
+    <section class="section quiz-section" id="latihan">
+      <div class="container quiz-layout">
+        <div class="quiz-intro">
+          <div class="eyebrow">اِخْتَبِرْ فَهْمَكَ / UJI PEMAHAMAN</div>
+          <h2>Latihan kecil,<br><em>kemajuan besar.</em></h2>
+          <p>Pilih kelas dan jawab pertanyaan. Setelah memilih jawaban, kamu akan mendapatkan umpan balik dan pembahasan singkat.</p>
+          <label class="select-label" for="quizClass">Paket latihan</label>
+          <select id="quizClass" class="reading-select">
+            <option value="X">Kelas X — Fondasi</option>
+            <option value="XI">Kelas XI — Pengembangan</option>
+            <option value="XII">Kelas XII — Penguatan</option>
+          </select>
+          <div class="quiz-progress-wrap"><div class="quiz-progress-label"><span>PROGRES LATIHAN</span><strong id="quizProgressText">0 / 5</strong></div><div class="progress-track"><span id="quizProgressBar"></span></div></div>
+          <div class="score-pill">✦ <span id="scoreValue">0</span> poin terkumpul</div>
+        </div>
+        <div class="quiz-panel">
+          <div class="quiz-panel-head"><span>ARABIYA MINI QUIZ</span><span id="questionNumber">PERTANYAAN 01</span></div>
+          <div class="quiz-question" id="quizQuestion" lang="ar" dir="rtl"></div>
+          <p class="quiz-instruction" id="quizInstruction"></p>
+          <div class="quiz-options" id="quizOptions"></div>
+          <div class="quiz-feedback" id="quizFeedback" aria-live="polite"></div>
+          <div class="quiz-panel-footer"><span id="quizHint">Pilih satu jawaban untuk melanjutkan.</span><button class="btn btn-primary btn-small" id="checkAnswer" disabled>Periksa jawaban</button></div>
+        </div>
       </div>
     </section>
 
     <section class="closing-cta">
       <div class="container closing-inner">
-        <div><div class="eyebrow eyebrow-light">خُطْوَةٌ جَدِيدَةٌ</div><h2>Siap meningkatkan kemampuan Bahasa Arabmu?</h2><p>Mulai dari satu kata, satu kaidah, dan satu latihan hari ini.</p></div>
-        <a class="btn btn-light" href="#kelas">Mulai perjalanan <span>→</span></a>
+        <div><div class="eyebrow eyebrow-light">خُطْوَةٌ جَدِيدَةٌ</div><h2>Satu kata hari ini, bekal untuk esok hari.</h2><p>Terus belajar, berlatih, dan tumbuh bersama Bahasa Arab.</p></div>
+        <a class="btn btn-light" href="#materi">Lanjutkan belajar <span>→</span></a>
         <div class="closing-arabic" lang="ar">اِبْدَأِ الْآنَ</div>
       </div>
     </section>
@@ -268,15 +229,22 @@
 
   <footer class="site-footer">
     <div class="container footer-main">
-      <a class="brand brand-footer" href="#beranda"><span class="brand-mark">ع</span><span class="brand-copy"><strong>ARABIYA</strong><small>Arabic Learning Space</small></span></a>
-      <p>Ruang belajar Bahasa Arab yang interaktif untuk siswa Madrasah Aliyah.</p>
-      <div class="footer-links"><a href="#kelas">Materi</a><a href="#kosakata">Kosakata</a><a href="#qawaid">Qawaid</a><a href="#latihan">Latihan</a></div>
+      <a class="brand brand-footer" href="#beranda"><span class="brand-mark">ع</span><span class="brand-copy"><strong>ARABIYA</strong><small>Arabic Learning Space 2.0</small></span></a>
+      <p>Ruang belajar Bahasa Arab interaktif untuk siswa Madrasah Aliyah.</p>
+      <div class="footer-links"><a href="#materi">Materi</a><a href="#kosakata">Kosakata</a><a href="#qawaid">Qawaid</a><a href="#latihan">Latihan</a></div>
     </div>
-    <div class="container footer-bottom"><span>© <span id="year"></span> ARABIYA. Dibuat untuk belajar dan bertumbuh.</span><span lang="ar" dir="rtl">بِاللُّغَةِ الْعَرَبِيَّةِ نَتَعَلَّمُ</span></div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> ARABIYA. Belajar dan bertumbuh.</span><span lang="ar" dir="rtl">بِاللُّغَةِ الْعَرَبِيَّةِ نَتَعَلَّمُ</span></div>
   </footer>
 
+  <dialog class="lesson-dialog" id="lessonDialog" aria-labelledby="dialogTitle">
+    <div class="dialog-head"><div><span class="eyebrow" id="dialogTag">MATERI PEMBELAJARAN</span><h2 id="dialogTitle">Judul materi</h2></div><button class="dialog-close" id="closeDialog" aria-label="Tutup materi">×</button></div>
+    <div id="dialogContent" class="dialog-content"></div>
+    <div class="dialog-actions"><span id="dialogStatus">Belum ditandai selesai</span><button class="btn btn-primary" id="completeLesson">Tandai selesai ✓</button></div>
+  </dialog>
+
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
- <script src="data.js"></script>
-<script src="app.js"></script>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
