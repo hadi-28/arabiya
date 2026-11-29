@@ -1,42 +1,66 @@
-# ARABIYA 2.0 — Arabic Learning Space
+# ARABIYA — Space Mission 4.0
 
-Website pembelajaran Bahasa Arab interaktif untuk Madrasah Aliyah kelas X, XI, dan XII.
+Paket ini mempertahankan website pembelajaran ARABIYA yang sudah ada dan meningkatkan game Space Mission menjadi petualangan arcade edukatif.
 
-## Fitur versi 2.0
-- Peta materi untuk kelas X, XI, dan XII.
-- 12 topik belajar dengan tujuan, konsep, contoh, aktivitas, dan refleksi.
-- Penanda materi selesai dan dashboard progres belajar.
-- Flashcard kosakata dengan pencarian, filter tema, dan audio browser.
-- Ringkasan qawaid per jenjang.
-- Bacaan Arab per jenjang dengan terjemahan dan audio.
-- Kuis 5 soal per jenjang dengan umpan balik dan poin.
-- Penyimpanan progres menggunakan `localStorage` pada browser/perangkat.
+## Isi paket
+- `index.html`, `style.css`, `app.js`, `data.js`: fondasi website ARABIYA.
+- `arabiya-v3-data.js`: materi tambahan kelas X, XI, XII.
+- `games.js`, `games.css`: arena mini-game yang sudah ada.
+- `space-shooter.js`, `space-shooter.css`: Space Mission 4.0.
+- `assets/crew-original.jpg`: foto asli kru yang dikirim pengguna.
+- `assets/pilot-01.png` s.d. `pilot-03.png`: ilustrasi pilot kartun untuk hangar/pemilihan karakter.
+- `assets/pilot-01-face.jpg` s.d. `pilot-03-face.jpg`: potongan wajah asli untuk ditampilkan pada kokpit pesawat saat terbang.
+- `vercel.json`: konfigurasi hosting statis Vercel.
 
-## Cara menjalankan
+## Fitur Space Mission 4.0
+1. Tiga karakter kru yang dapat dipilih; pilot utama default adalah karakter di tengah foto.
+2. Empat skin pesawat; skin tambahan dapat dibuka menggunakan koin permainan.
+3. Empat pilihan wilayah galaksi dengan latar planet, nebula, asteroid, bintang, dan radar.
+4. Eksplorasi bebas: pilot mencari dan mendekati Data Beacon untuk membuka soal Bahasa Arab.
+5. Drone jawaban yang harus ditembak; semua opsi memakai tampilan yang sama agar kunci jawaban tidak terlihat.
+6. Laser, turbo, rudal, perisai, koin, dan power-up.
+7. Boss encounter, combo, skor, nyawa, batas waktu, XP, serta hadiah.
+8. Efek partikel dan sound effects sederhana menggunakan Web Audio API.
+9. Kontrol keyboard dan tombol sentuh untuk ponsel.
+10. Progres, koin, skin yang dibuka, dan rekor disimpan di `localStorage` browser.
+
+## Menjalankan di komputer
 1. Ekstrak ZIP.
-2. Buka `index.html` di browser untuk melihat website.
-3. Untuk publikasi GitHub Pages, unggah seluruh file ke root repository.
+2. Buka folder hasil ekstrak.
+3. Jalankan `index.html` dengan browser modern (Chrome atau Edge).
+4. Untuk pengalaman terbaik, jalankan melalui server lokal atau deploy ke hosting statis.
 
-## Struktur file
-- `index.html`
-- `style.css`
-- `data.js`
-- `app.js`
-- `favicon.svg`
-- `README.md`
-
-## Memperbarui repository GitHub
+## Mengunggah ke GitHub
 1. Buka repository `hadi-28/arabiya`.
 2. Pilih **Add file → Upload files**.
-3. Ekstrak ZIP ini di komputer.
-4. Buka folder hasil ekstrak, lalu pilih keenam file di dalamnya (bukan ZIP dan bukan folder luarnya).
-5. Seret file ke halaman Upload files GitHub.
-6. Pastikan file diarahkan ke root repository, bukan ke folder baru.
-7. Commit changes ke branch `main`.
-8. Tunggu GitHub Pages selesai membangun ulang website.
+3. Ekstrak ZIP ini, lalu unggah seluruh isi folder ke root repository (bukan folder luar).
+4. Jika GitHub menanyakan file yang sama, pilih untuk mengganti versi lama dengan versi dari paket ini.
+5. Commit perubahan ke branch `main`.
+6. Pastikan folder `assets/` ikut terunggah, karena game memuat gambar dari folder tersebut.
 
-## Catatan kurikulum
-Topik dan contoh pada versi ini merupakan rancangan bahan belajar awal untuk MA. Konten belum dimaksudkan sebagai salinan daftar bab resmi. Guru/pengelola perlu menyesuaikan urutan, kedalaman, istilah, tujuan, dan asesmen dengan CP, ATP, buku ajar yang digunakan, serta kebijakan madrasah.
+## Deploy ke Vercel
+Jika proyek Vercel sudah terhubung ke repository GitHub yang sama:
+1. Commit seluruh file ke branch yang terhubung (umumnya `main`).
+2. Vercel akan menjalankan deployment otomatis.
+3. Tunggu status deployment menjadi **Ready**, lalu buka domain proyek.
+4. Jika deployment tidak terpicu, buka Vercel → Project → Deployments dan pilih **Redeploy** pada deployment terbaru.
 
-## Catatan penyimpanan
-Progres dan poin tersimpan di browser/perangkat yang digunakan. Data tidak tersinkron otomatis antarperangkat dan dapat hilang jika data situs/browser dihapus.
+Pengaturan proyek statis:
+- Framework Preset: `Other`
+- Build Command: kosong
+- Output Directory: `.`
+- Root Directory: `./`
+
+## Catatan
+- Website ini tetap menggunakan HTML, CSS, dan JavaScript statis; tidak memerlukan server backend untuk menjalankan game.
+- Skor, koin, skin, dan progres tersimpan secara lokal di browser. Data belum tersinkron antarperangkat dan belum memiliki leaderboard bersama.
+- Foto asli dan ilustrasi karakter disertakan sebagai aset lokal. Jangan menghapus folder `assets/`.
+- Isi kuis berasal dari data pembelajaran ARABIYA yang ada di proyek.
+
+
+## Perbaikan soal 4.0.1
+- Soal pertama dan Data Beacon kini dimuat otomatis saat misi dimulai.
+- Teks pertanyaan ditampilkan di panel sebelum drone jawaban aktif.
+- Tombol **BUKA SOAL** dapat digunakan sebagai alternatif mendekati beacon.
+- Posisi beacon awal disesuaikan agar lebih mudah dijangkau pesawat.
+- Bank soal tersedia untuk kelas X, XI, dan XII pada mode Mufradat, Nahwu, Sharaf, dan Tarjamah.
