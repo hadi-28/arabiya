@@ -1,0 +1,66 @@
+/* ARABIYA SPACE MISSION — arcade shooter */
+#gameStage .space-lobby,#gameStage .space-result {
+  color:#eef5ff; border-radius:18px; padding:clamp(22px,4vw,42px); overflow:hidden;
+  background:radial-gradient(circle at 82% 12%,rgba(71,117,164,.36),transparent 25%),
+  radial-gradient(circle at 12% 90%,rgba(26,115,111,.24),transparent 28%),
+  linear-gradient(135deg,#091a31,#102b4a 58%,#071426);
+}
+.space-lobby{display:grid;grid-template-columns:1.2fr .8fr;gap:26px}
+.space-intro{align-self:center}
+.space-eyebrow{display:inline-block;color:#f2c477;font-size:10px;font-weight:800;letter-spacing:.18em}
+.space-lobby h3,.space-result h3{color:#fff;font:500 clamp(28px,4vw,42px)/1.12 'Playfair Display',Georgia,serif;margin:12px 0}
+.space-intro p,.space-result>p{color:#bfd0e1;font-size:13px;line-height:1.8;max-width:540px}
+.space-pills{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}
+.space-pills span{border:1px solid rgba(220,235,255,.18);border-radius:999px;padding:8px 12px;color:#e2edf7;font-size:11px}
+.space-setup{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:15px;padding:20px;display:grid;gap:13px}
+.space-setup label{display:grid;gap:6px;color:#dbe8f5;font-size:11px;font-weight:700}
+.space-setup select{width:100%;border:1px solid rgba(255,255,255,.18);border-radius:9px;padding:11px 12px;background:#f8fafc;color:#183047;font:600 12px 'DM Sans',Arial,sans-serif}
+.space-start,.space-back,.space-pause{border:0;border-radius:9px;padding:13px 18px;cursor:pointer;font:800 12px 'DM Sans',Arial,sans-serif}
+.space-start{background:#e9b966;color:#1a2c40;box-shadow:0 8px 22px rgba(0,0,0,.16)}
+.space-start:hover{background:#ffd58c;transform:translateY(-1px)}
+.space-best{margin:0;color:#b9cce0;font-size:11px}.space-best strong{color:#ffd58c}
+.space-how{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:9px 18px;border-top:1px solid rgba(255,255,255,.15);padding-top:17px;color:#b9cce0;font-size:11px}
+.space-how b{color:#f2c477;letter-spacing:.12em}
+.space-game{background:#071426;color:#eef5ff;border-radius:17px;padding:clamp(12px,2.2vw,22px);overflow:hidden}
+.space-hud{display:grid;grid-template-columns:repeat(5,minmax(0,1fr)) auto;gap:9px;align-items:center;margin-bottom:12px}
+.space-hud>div{min-width:0;background:#112b48;border:1px solid rgba(194,218,240,.12);border-radius:9px;padding:8px 10px;display:grid;gap:3px}
+.space-hud small{color:#9eb7cf;font-size:8px;letter-spacing:.13em;font-weight:800}
+.space-hud strong{color:#fff;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#ssLives{font-size:12px;letter-spacing:-2px}
+.space-pause{background:#e8eef6;color:#19344f;padding:10px 12px;white-space:nowrap}
+.space-question{text-align:center;border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:13px 14px 15px;margin-bottom:11px;background:linear-gradient(120deg,rgba(22,54,84,.96),rgba(17,42,69,.96))}
+.space-question>span{color:#f2c477;font-size:8px;letter-spacing:.17em;font-weight:800}
+.space-question p{color:#b9cce0;font-size:11px;margin:6px 0}
+.space-question strong{display:block;color:#fff;font:700 clamp(19px,3vw,27px)/1.55 'Noto Naskh Arabic','Tahoma',serif}
+.space-question small{display:block;color:#f4d18e;font-size:10px;margin-top:5px;min-height:14px}
+.space-canvas-wrap{position:relative;border:1px solid #294966;border-radius:12px;overflow:hidden;background:#071426}
+#ssCanvas{display:block;width:100%;height:auto;aspect-ratio:960/520;touch-action:none}
+.space-overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:rgba(4,12,25,.78);color:#fff;text-align:center}
+.space-overlay[hidden]{display:none}
+.space-overlay b{color:#ffd58c;font:700 38px 'Playfair Display',Georgia,serif}
+.space-overlay span{color:#c5d5e5;font-size:12px}
+.space-controls{display:flex;justify-content:center;align-items:center;gap:14px;margin:13px 0 6px}
+.space-controls button{min-width:76px;min-height:48px;border:1px solid #42617e;border-radius:11px;background:#173957;color:#fff;font-size:20px;font-weight:900;touch-action:none;user-select:none}
+.space-controls .space-fire{min-width:130px;background:#e2a84e;color:#1b2b3d;font-size:12px;letter-spacing:.1em}
+.space-help{text-align:center;color:#8ea9c3;font-size:10px}
+.space-result{text-align:center}
+.space-result-icon{font-size:54px;margin-bottom:10px}
+.space-result h3{margin-bottom:8px}
+.space-result>p{margin:0 auto 14px}
+.space-result-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:24px 0}
+.space-result-grid>div{border:1px solid rgba(255,255,255,.15);border-radius:11px;padding:14px 8px;background:rgba(255,255,255,.07);display:grid;gap:6px}
+.space-result-grid small{color:#a9bfd4;font-size:8px;letter-spacing:.1em}
+.space-result-grid strong{color:#ffd58c;font-size:24px}
+.space-result-note{color:#a9bfd4!important;font-size:10px!important}
+.space-result-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:18px}
+.space-back{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.2)}
+@media(max-width:760px){
+ .space-lobby{grid-template-columns:1fr}.space-how{grid-column:auto;display:grid;gap:8px}
+ .space-hud{grid-template-columns:repeat(3,minmax(0,1fr))}.space-pause{grid-column:span 3}
+ .space-result-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:420px){
+ .space-game{padding:9px}.space-hud{gap:5px}.space-hud>div{padding:7px 6px}
+ .space-hud strong{font-size:12px}.space-controls{gap:8px}
+ .space-controls button{min-width:65px;min-height:45px}.space-controls .space-fire{min-width:110px}
+}
