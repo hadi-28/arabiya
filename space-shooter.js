@@ -272,7 +272,7 @@
   function drawEnemies(c) {
     const opts=game.q.options, xs=lanes(opts.length), cw=opts.length===4?190:220;
     opts.forEach((label,i)=>{
-      const x=xs[i], y=game.enemyY, gold=i===game.q.answer;
+      const x=xs[i], y=game.enemyY, gold=false;
       c.save();c.shadowColor=gold?'#d9a84f':'#78a5d1';c.shadowBlur=14;c.fillStyle=gold?'#b77b32':'#4c7ca7';
       c.beginPath();c.ellipse(x,y-38,36,12,0,0,Math.PI*2);c.fill();c.fillStyle='#d8e9f6';c.beginPath();c.arc(x,y-43,14,Math.PI,0);c.fill();c.restore();
       c.save();c.shadowColor=gold?'#d9a84f':'#78a5d1';c.shadowBlur=game.boss?20:10;
